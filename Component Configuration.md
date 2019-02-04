@@ -10,5 +10,5 @@ You can run it using the following command:
 
 **docker run -p [PORT]:8080 -e CLIENT_ID='[CLIENT-ID]' -e SIL_URL='[SIL-URL]' docker-activage.satrd.es/component-configuration:1.0**
 
-* **CLINET-ID**: Client ID with whom we are registered in the SIL.
+* **CLIENT-ID**: Client ID with whom we are registered in the SIL.
 * **SIL-URL**: URL where the SIL is deployed.
